@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### Removes Outlook overrides - crashing Classic
+  Outlook Classic in particular was not able to process mso conditionals in Email HTML and would freeze and need to be force quit when MJML email recipients would open an email containing these mso conditionals in this client. This has been corrected to use a different method to enforce brand colors across light/dark modes rather than mso conditionals, to stop crashes in Outlook Classic.
+  
+  Resolves https://github.com/CuBoulder/tiamat-theme/issues/1891
+---
+
 - ### Adds update hook for MJML config
   Adds update hook for MJML config
 ---
