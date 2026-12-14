@@ -168,10 +168,10 @@ site_search_options:
     label: 'This site'
     placeholder: 'Search this site'
   default:
-    url: 'https://www.colorado.edu/search'
+    url: 'https://www.colorado.edu/search/results'
     label: 'All of Colorado.edu'
     placeholder: 'Search Colorado.edu'
-    parameter: 'cse'
+    parameter: keys
 
 external_services:
   mainstay:
